@@ -1,6 +1,8 @@
 # Welcome to the openCV-ffmpeg-Installation-steps wiki!
 
-    Today we are going to Install openCV (3.1.0) and Python2.7 . The OpenCV Library needs to be compiled with ffmpeg to support video I/O but to my surpise OpenCV by default has ffmpeg support DISABLED. So I have to download the Opencv source code and compile it again. I had alot of trouble and also wasted several day in doing it. So I don't want anyone to go through the same again.
+    
+
+Today we are going to Install openCV (3.1.0) and Python2.7 . The OpenCV Library needs to be compiled with ffmpeg to support video I/O but to my surpise OpenCV by default has ffmpeg support DISABLED. So I have to download the Opencv source code and compile it again. I had alot of trouble and also wasted several day in doing it. So I don't want anyone to go through the same again.
 
 **DISCLAIMER : These things worked for me and hope that they work for you also. But I can't assure you anything !!**
 
@@ -80,7 +82,8 @@ Clone OpenCV and OpenCV_contrib from github
 `git checkout 3.1.0`
 
 # Step 12:
-Replacing opencv/modules/videoio/src/cap_ffmpeg_impl.hpp with this file (copy the contents of this file to cap_ffmpeg_impl.hpp and save it )
+Replacing opencv/modules/videoio/src/cap_ffmpeg_impl.hpp with [cap_ffmpeg_impl.hpp](https://github.com/Ankur-singh/openCV-ffmpeg-Installation-steps/blob/master/cap_ffmpeg_impl.hpp) (copy the contents to cap_ffmpeg_impl.hpp and save it)
+
 
 # Step 13:
 Building the package
@@ -115,7 +118,7 @@ Finally to confirm the installation, try running
 >`cv.__version__`   # output '3.1.0'
 
 
-Or Download this file and then run
+Or Download [open.py](https://github.com/Ankur-singh/openCV-ffmpeg-Installation-steps/blob/master/open.py) and then run
 
 `python open.py`
 
